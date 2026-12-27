@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Francesco Rossi, building apps with AI">
+  <defs>
+    <linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1B1230"/><stop offset=".6" stop-color="#4A2A94"/><stop offset="1" stop-color="#9B6BF2"/></linearGradient>
+    <style>.d{animation:f 5s ease-in-out infinite}.b{animation-delay:-1.6s}.c{animation-delay:-3.2s}@keyframes f{50%{transform:translateY(-12px)}}@media(prefers-reduced-motion:reduce){.d{animation:none}}text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}</style>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#g)"/>
+  <circle class="d" cx="930" cy="160" r="20" fill="#fff" opacity=".9"/>
+  <circle class="d b" cx="1000" cy="160" r="20" fill="#fff" opacity=".65"/>
+  <circle class="d c" cx="1070" cy="160" r="20" fill="#FFD166"/>
+  <text x="72" y="150" font-size="68" font-weight="700" fill="#fff">Francesco Rossi</text>
+  <text x="74" y="204" font-size="30" fill="#E4D8FF">I build iPhone apps with AI inside.</text>
+</svg>
